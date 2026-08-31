@@ -18,7 +18,7 @@ serde = ["dep:serde", "dep:serde_json", "chrono/serde", "ssql-macro/serde" ]
 
 [dependencies]
 ssql-macro = { version = "0.2.0", path = "ssql-macro" }
-tiberius = { version = "0.12.2"}
+tiberius = { package = "tiberius-ng", version = "0.13"}
 tokio = { version = "1.37.0", features = ["rt", "net"] }
 tokio-util = { version = "0.7.11", features = ["compat"] }
 futures-lite = "2.3.0"
@@ -45,6 +45,6 @@ optional = true
 [dev-dependencies]
 deadpool-tiberius = "0.1.8"
 chrono = { version = "0.4.38", features = ['serde'] }
-tiberius = { version = "0.12.2", features=["chrono"]}
+tiberius = { package = "tiberius-ng", version = "0.13", features=["chrono"]}
 tokio = { version = "1.24.1", features = ["rt", "net", "macros"] }
 serde = {version = "1.0", features = ["derive"]}
